@@ -1,0 +1,6 @@
+{
+  "name": "DAVI Portfolio Accounting",
+  "description": "Property accounting dashboard with AI invoice scanning, separation-of-duties workflows, rent and expense GAAP ledgers, HUD 4350 tax submissions, and autonomous GAAP controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
